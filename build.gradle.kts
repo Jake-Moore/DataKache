@@ -10,7 +10,7 @@ plugins {
     id("maven-publish")
 
     // Detekt Code Quality Plugin
-    id("dev.detekt") version "2.0.0-alpha.6"
+    id("dev.detekt") version "2.0.0-alpha.7"
 
     // Kotlin Plugins
     kotlin("jvm")
